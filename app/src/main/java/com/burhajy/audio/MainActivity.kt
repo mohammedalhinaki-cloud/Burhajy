@@ -79,7 +79,7 @@ private fun AudioApp(catalog: Catalog, controller: MediaController?, connectionE
         controller.play()
     }
     Column(Modifier.fillMaxSize().safeDrawingPadding().padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        Text("مصحف الشيخ محمد برهجي", style = MaterialTheme.typography.headlineSmall)
+        Text("مشغل قرآن MP3", style = MaterialTheme.typography.headlineSmall)
         Text("المصحف الصوتي • يعمل دون إنترنت", style = MaterialTheme.typography.bodyMedium)
         (connectionError ?: playerError)?.let { Text(it, color = MaterialTheme.colorScheme.error) }
         if (controller == null && connectionError == null) LinearProgressIndicator(Modifier.fillMaxWidth())

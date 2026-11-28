@@ -57,7 +57,7 @@ export default function HomeScreen({
             </div>
             <div>
               <h1 className="text-xl font-extrabold leading-tight">
-                المصحف المرتل
+                مشغل قرآن MP3
               </h1>
               <p className="text-emerald-100/90 text-sm">
                 الشيخ أ.د. محمد برهجي — حفص عن عاصم
