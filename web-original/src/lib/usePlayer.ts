@@ -330,7 +330,7 @@ export function usePlayer(): PlayerApi {
       ms.metadata = new MediaMetadata({
         title: `سورة ${getSurah(surah).name}`,
         artist: "الشيخ أ.د. محمد برهجي",
-        album: "المصحف المرتل — حفص عن عاصم",
+        album: "مشغل قرآن MP3 — حفص عن عاصم",
       });
     }
     ms.setActionHandler("play", () => void audioRef.current!.play().catch(() => undefined));
